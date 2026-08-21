@@ -1,7 +1,7 @@
 {
-  "name": "discord-bot",
+  "name": "empty-discord",
   "version": "1.0.0",
-  "description": "Standalone Discord Bot with Music Player, Leveling, RPG, and Moderation",
+  "description": "Empty Discord Bot with Music Player, Leveling, RPG, AI Chat, and Dashboard",
   "main": "index.js",
   "scripts": {
     "start": "node index.js",
